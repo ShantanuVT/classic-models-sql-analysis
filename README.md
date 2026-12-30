@@ -17,7 +17,7 @@ The project focuses on extracting business insights from product, customer, orde
 - PostgreSQL
 - pgAdmin 4
 - SQL
-- JOINs
+- JOINS
 - Subqueries
 - Common Table Expressions (CTEs)
 - Aggregate Functions
@@ -55,7 +55,6 @@ Developing recommendations based on SQL analysis results.
 - `database/` – Database creation and demonstration data.
 - `queries/` – SQL analysis scripts.
 - `docs/` – Database schema and ER diagram.
-- `results/` – Analysis findings and screenshots.
 
 ## How to Run
 1. Install PostgreSQL and pgAdmin 4.
